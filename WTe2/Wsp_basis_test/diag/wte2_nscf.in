@@ -1,0 +1,42 @@
+&CONTROL
+  calculation = 'nscf'
+  prefix      = 'wte2'
+  outdir      = './tmp'
+  pseudo_dir    = '/home/haney411/wrk/qe/PseudoDojo_nc-fr-04_pbe_standard'
+/
+&SYSTEM
+  ibrav       = 4
+  celldm(1)   = 6.727870
+  celldm(3)   = 5.617978
+  nat         = 3
+  ntyp        = 2
+  ecutwfc       = 80.0
+  noncolin      = .true.
+  lspinorb      = .true.
+  nbnd          = 200
+  occupations = 'smearing'
+  smearing    = 'cold'
+  degauss     = 0.005
+/
+&ELECTRONS
+  conv_thr       = 1.0d-8
+  diago_full_acc = .true.
+/
+ATOMIC_SPECIES
+  W      183.84   W.upf
+  Te     127.60   Te.upf
+ATOMIC_POSITIONS {crystal}
+  W   0.333333333  0.666666667  0.500000000
+  Te  0.666666667  0.333333333  0.586800000
+  Te  0.666666667  0.333333333  0.413200000
+K_POINTS crystal
+9
+  0.00000000 0.00000000 0.00000000 1.0
+  0.00000000 0.33333333 0.00000000 1.0
+  0.00000000 0.66666667 0.00000000 1.0
+  0.33333333 0.00000000 0.00000000 1.0
+  0.33333333 0.33333333 0.00000000 1.0
+  0.33333333 0.66666667 0.00000000 1.0
+  0.66666667 0.00000000 0.00000000 1.0
+  0.66666667 0.33333333 0.00000000 1.0
+  0.66666667 0.66666667 0.00000000 1.0

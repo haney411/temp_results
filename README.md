@@ -69,7 +69,11 @@ The band-overlay plots are in `<Mat>/wannier/*_bands_check.png`.
     and nothing plateaus.
   - The valence bands and the lowest conduction pair are fit to ≲3 meV in every case.
   - froz 4.6–4.7 is the best compromise. Details are in `window_scans/wte2_froz*`.
-  - **A larger basis (adding W s and p) is the next test.**
+  - **A larger basis (adding W s and p, 30 WFs) was tested and is not viable.** A diagnostic
+    NSCF (3×3 grid, 200 bands to ~30 eV) shows that the W s/p projector weight lies almost entirely
+    in the W 5s/5p semicore (85% / 89%). Bands 33–64 hold 10.6% / 4.0%, and bands 65–200 add only
+    1.4% / 2.0%, so there is no W 6s/6p manifold for more bands to capture. The 22-WF result stands.
+    See `WTe2/Wsp_basis_test/`.
 - **GeS: the first window choice (froz 3.55) was bad and has been superseded.** It sat 40 meV
   below the first band from outside the s+p set.
   - Effects: the Wannierization didn't converge, time-reversal symmetry was broken by up to

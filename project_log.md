@@ -257,3 +257,26 @@ bit-identical to the pre-edit code (110 arrays, all formulations, MoS2 Wannier i
 36 nonzero components agree to 1.8e-13. Docs (`user_guide.md` "exactly two entries") not yet updated.
 Drivers: `scripts/run_dQ.py` (dQ, explicit components), `scripts/band_edges.py TB CEN NOCC`, `scripts/band_edges3d.py TB CEN NOCC [n]` (3D),
 `scripts/check_wannier_bands.py` (Wannier `_tb.dat` vs DFT bands.out), `scripts/make_soc_inputs.py`.
+
+## Results repo (2026-11-30)
+Pushed to `git@github.com:haney411/temp_results.git` (main) from `/home/haney411/wrk/temp_results`:
+README (summary), per-material dQ/ wannier/ (tb.dat gzipped) dft/ (inputs+outputs), window
+scans, scripts + diagnostics, tightbinding 3D-nk patch, `project_log.md` = this file.
+Large intermediates (mmn/amn/chk/tmp) not pushed.
+
+## WTe2 larger basis (W s,p,d + Te p = 30 spinor WFs), 2026-11-30/12-01 — not viable, dropped
+Dir `../qe/WTe2_soc_wannier_Wsp/` (reuses the original mmn/eig: nnkp k-blocks identical;
+new amn only, pw2wan 25 min). First try with the existing 32 bands (33–64, up to ~9.9 eV),
+froz 4.60, win 10.2: **failed** — Ω 265.5, W s/p WFs 11–29 Å² and off-site, wannierise not
+converged (2000 iter, 45 min). Projectability: bands 33–64 hold only 11% (W s) / 4% (W p) of
+the hydrogenic projector weight (W d 78%, Te p 57%) → W s/p lies higher, among vacuum states
+of the slab. W.upf has no 6p PP_CHI (5s,5p,5d,6s only) → projwfc can't locate 6p.
+Diagnostic `diag/`: 3×3 grid NSCF with nbnd 200, amn only → cumulative W s/p weight vs band,
+to size a full NSCF (the full 18×18 one with 64 bands took 8 h).
+**Diagnostic result (2026-12-01; NSCF 2h01, 3×3 grid, 200 bands up to ~30 eV; amn also over all
+200 bands incl. excluded 1–32 in `diag/allbands/`):** the hydrogenic W s / W p projector weight is
+essentially complete within bands 1–200 (97% / 95%), and it sits in the **W 5s (−72 eV) and 5p
+(−44, −34 eV) semicore** (85% / 89%). Bands 33–64 hold 10.6% / 4.0%; bands 65–200 add only
+1.4% / 2.0%, spread thinly with no band concentrating it. There is no W 6s/6p manifold
+higher up to be captured, so a full NSCF with more bands would not fix the 30-WF model. **Dropped;
+the 22-WF (W d + Te p) result with its ±10–15% window systematic stands.** No full NSCF was run.

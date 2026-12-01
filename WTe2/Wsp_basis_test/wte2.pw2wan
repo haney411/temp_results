@@ -1,0 +1,8 @@
+&inputpp
+  outdir    = '/home/haney411/wrk/qe/WTe2_soc_wannier/tmp'
+  prefix    = 'wte2'
+  seedname  = 'wte2'
+  write_amn = .true.
+  write_mmn = .false.
+  spin_component = 'none'
+/
