@@ -1,0 +1,31 @@
+  [wannier_tb] 22 WFs, 333 R-vectors; centres from wte2_centres.xyz; position blocks Hermitian-paired (max asymmetry 2.25e-02 A)
+  [wannier_tb] WARNING: the R=0 band-diagonal of the position blocks disagrees with the centres for WF(s) [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] in component(s) 'z' (max 20.001 A) — Berry-phase wrapping or branch-cut scramble in Wannier90's <0n|r|0n>.  Replaced by the centres.  The band-diagonal R!=0 elements of 'z' come from the same log and may be unreliable: avoid the 'z' position operator from this file.
+  [delta_Q] wannier_r=True: Wannier-gauge position correction enabled (finite-spread part of r from the _tb.dat position blocks, applied to r, r^{a;b} and the current vertex)
+  Delta Q: components=['yy', 'xx'], field_direction=['y'], eta=0.0, eta_sos=0.0001, wannier_r=True, formulation=thermal (+ delta_Q_tau per unit tau)
+  Delta Q: 3600 k-points on 4 rank(s)
+  k-point 90/900 on rank 0 (10%)
+  k-point 180/900 on rank 0 (20%)
+  k-point 270/900 on rank 0 (30%)
+  k-point 360/900 on rank 0 (40%)
+  k-point 450/900 on rank 0 (50%)
+  k-point 540/900 on rank 0 (60%)
+  k-point 630/900 on rank 0 (70%)
+  k-point 720/900 on rank 0 (80%)
+  k-point 810/900 on rank 0 (90%)
+  k-point 900/900 on rank 0 (100%)
+  Delta Q: components=['yx', 'xy'], field_direction=['x'], eta=0.0, eta_sos=0.0001, wannier_r=True, formulation=thermal (+ delta_Q_tau per unit tau)
+  Delta Q: 3600 k-points on 4 rank(s)
+  k-point 90/900 on rank 0 (10%)
+  k-point 180/900 on rank 0 (20%)
+  k-point 270/900 on rank 0 (30%)
+  k-point 360/900 on rank 0 (40%)
+  k-point 450/900 on rank 0 (50%)
+  k-point 540/900 on rank 0 (60%)
+  k-point 630/900 on rank 0 (70%)
+  k-point 720/900 on rank 0 (80%)
+  k-point 810/900 on rank 0 (90%)
+  k-point 900/900 on rank 0 (100%)
+# delta_Q^(ab)(c), thermal, wannier_r on, ef=1.8441, kT=0.025, eta_sos=0.0001; per cell, BZ average
+#           nk             yyy             xxy             yxx             xyx     max|Im|   time_s
+         60x60    -0.764714120     0.742540045     0.708822003     0.708822003     6.1e-05      182
+

@@ -1,0 +1,38 @@
+&CONTROL
+  calculation   = 'bands'
+  prefix        = 'mos2'
+  outdir        = './tmp'
+  pseudo_dir    = '/home/haney411/wrk/qe/PseudoDojo_nc-fr-04_pbe_standard'
+/
+
+&SYSTEM
+  ibrav         = 4
+  celldm(1)     = 5.9716
+  celldm(3)     = 6.3293
+  nat           = 3
+  ntyp          = 2
+  ecutwfc       = 80.0
+  noncolin      = .true.
+  lspinorb      = .true.
+  nbnd          = 44
+/
+
+&ELECTRONS
+  conv_thr      = 1.0d-10
+/
+
+ATOMIC_SPECIES
+  Mo      95.94   Mo.upf
+  S      32.065   S.upf
+
+ATOMIC_POSITIONS {crystal}
+  Mo   0.333333333  0.666666667  0.500000
+  S    0.666666667  0.333333333  0.578250
+  S    0.666666667  0.333333333  0.421750
+
+K_POINTS {crystal_b}
+4
+  0.000000  0.000000  0.000000  30  ! G
+  0.500000  0.000000  0.000000  20  ! M
+  0.333333  0.333333  0.000000  30  ! K
+  0.000000  0.000000  0.000000  0   ! G

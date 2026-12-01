@@ -1,0 +1,31 @@
+  [wannier_tb] 32 WFs, 195 R-vectors; centres from ges_centres.xyz; position blocks Hermitian-paired (max asymmetry 2.00e-02 A)
+  [delta_Q] wannier_r=True: Wannier-gauge position correction enabled (finite-spread part of r from the _tb.dat position blocks, applied to r, r^{a;b} and the current vertex)
+  Delta Q: components=['xx', 'yy'], field_direction=['x'], eta=0.0, eta_sos=0.0001, wannier_r=True, formulation=thermal (+ delta_Q_tau per unit tau)
+  Delta Q: 17280 k-points on 4 rank(s)
+  k-point 432/4320 on rank 0 (10%)
+  k-point 864/4320 on rank 0 (20%)
+  k-point 1296/4320 on rank 0 (30%)
+  k-point 1728/4320 on rank 0 (40%)
+  k-point 2160/4320 on rank 0 (50%)
+  k-point 2592/4320 on rank 0 (60%)
+  k-point 3024/4320 on rank 0 (70%)
+  k-point 3456/4320 on rank 0 (80%)
+  k-point 3888/4320 on rank 0 (90%)
+  k-point 4320/4320 on rank 0 (100%)
+  Delta Q: components=['xy', 'yx'], field_direction=['y'], eta=0.0, eta_sos=0.0001, wannier_r=True, formulation=thermal (+ delta_Q_tau per unit tau)
+  Delta Q: 17280 k-points on 4 rank(s)
+  k-point 432/4320 on rank 0 (10%)
+  k-point 864/4320 on rank 0 (20%)
+  k-point 1296/4320 on rank 0 (30%)
+  k-point 1728/4320 on rank 0 (40%)
+  k-point 2160/4320 on rank 0 (50%)
+  k-point 2592/4320 on rank 0 (60%)
+  k-point 3024/4320 on rank 0 (70%)
+  k-point 3456/4320 on rank 0 (80%)
+  k-point 3888/4320 on rank 0 (90%)
+  k-point 4320/4320 on rank 0 (100%)
+# delta_Q^(ab)(c), thermal, wannier_r on, ef=-0.9141, kT=0.025, eta_sos=0.0001; per cell, BZ average
+#           nk             xxx             yyx             xyy             yxy     max|Im|   time_s
+         60x72    -0.647735844     1.296828474     1.173900133     1.173900133     3.5e-07      212
+       120x144    -0.647467153     1.297141885     1.173445332     1.173445332     3.2e-07      810
+

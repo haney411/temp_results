@@ -1,0 +1,33 @@
+  [wannier_tb] 22 WFs, 149 R-vectors; centres from mos2_centres.xyz; position blocks Hermitian-paired (max asymmetry 1.33e-02 A)
+  [wannier_tb] WARNING: the R=0 band-diagonal of the position blocks disagrees with the centres for WF(s) [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] in component(s) 'z' (max 20.001 A) — Berry-phase wrapping or branch-cut scramble in Wannier90's <0n|r|0n>.  Replaced by the centres.  The band-diagonal R!=0 elements of 'z' come from the same log and may be unreliable: avoid the 'z' position operator from this file.
+  [delta_Q] wannier_r=True: Wannier-gauge position correction enabled (finite-spread part of r from the _tb.dat position blocks, applied to r, r^{a;b} and the current vertex)
+  Delta Q: components=['yy', 'xx'], field_direction=['y'], eta=0.0, eta_sos=0.0001, wannier_r=True, formulation=thermal (+ delta_Q_tau per unit tau)
+  Delta Q: 57600 k-points on 4 rank(s)
+  k-point 1440/14400 on rank 0 (10%)
+  k-point 2880/14400 on rank 0 (20%)
+  k-point 4320/14400 on rank 0 (30%)
+  k-point 5760/14400 on rank 0 (40%)
+  k-point 7200/14400 on rank 0 (50%)
+  k-point 8640/14400 on rank 0 (60%)
+  k-point 10080/14400 on rank 0 (70%)
+  k-point 11520/14400 on rank 0 (80%)
+  k-point 12960/14400 on rank 0 (90%)
+  k-point 14400/14400 on rank 0 (100%)
+  Delta Q: components=['yx', 'xy'], field_direction=['x'], eta=0.0, eta_sos=0.0001, wannier_r=True, formulation=thermal (+ delta_Q_tau per unit tau)
+  Delta Q: 57600 k-points on 4 rank(s)
+  k-point 1440/14400 on rank 0 (10%)
+  k-point 2880/14400 on rank 0 (20%)
+  k-point 4320/14400 on rank 0 (30%)
+  k-point 5760/14400 on rank 0 (40%)
+  k-point 7200/14400 on rank 0 (50%)
+  k-point 8640/14400 on rank 0 (60%)
+  k-point 10080/14400 on rank 0 (70%)
+  k-point 11520/14400 on rank 0 (80%)
+  k-point 12960/14400 on rank 0 (90%)
+  k-point 14400/14400 on rank 0 (100%)
+# delta_Q^(ab)(c), thermal, wannier_r on, ef=0.0207, kT=0.025, eta_sos=0.0001; per cell, BZ average
+#           nk             yyy             xxy             yxx             xyx     max|Im|   time_s
+         60x60    -0.674069638     0.669463690     0.657264374     0.657264374     7.0e-07       85
+       120x120    -0.674070199     0.669528012     0.657233699     0.657233699     1.8e-07      329
+       240x240    -0.674070339     0.669544092     0.657226030     0.657226030     4.4e-08     1273
+
